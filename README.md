@@ -249,4 +249,4 @@ Third-party datasets remain governed by their original terms.
 
 ---
 
-**Author:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/confidence-calibrated-source-screening](https://yimings.com.cn/research/confidence-calibrated-source-screening)
+**Maintainer:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/confidence-calibrated-source-screening](https://yimings.com.cn/research/confidence-calibrated-source-screening)
