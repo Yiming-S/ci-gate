@@ -246,3 +246,7 @@ Original source code is licensed under the MIT License in [`LICENSE`](LICENSE).
 The released aggregate result files and archived figures are licensed under
 CC BY 4.0 as specified in [`LICENSES/RESULTS.md`](LICENSES/RESULTS.md).
 Third-party datasets remain governed by their original terms.
+
+---
+
+**Author:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/confidence-calibrated-source-screening](https://yimings.com.cn/research/confidence-calibrated-source-screening)
